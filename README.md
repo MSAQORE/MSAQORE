@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./banner.png" width="100%">
+  <img src="./A239AB3F-3EFE-4587-B7A7-CA7F5EAE1923.png" width="100%">
 </p>
 
 <h3 align="center">Think. Build. Secure.</h3>
@@ -30,7 +30,9 @@ Software Testing & Release Readiness Tool.
 ---
 
 <p align="center">
-Engineering Ideas. Building Solutions.
+  Engineering Ideas. Building Solutions.
 </p>
 
-<p align="center">© 2026 MSAQORE</p>
+<p align="center">
+  © 2026 MSAQORE
+</p>
